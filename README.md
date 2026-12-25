@@ -80,6 +80,7 @@ AI tools (CLI / MCP / HTTP API)
 
 - [Architecture (ZH)](docs/architecture.md)
 - [Agent Protocol (ZH)](docs/protocol.md)
+- [AI Skill](skills/ai-computer-bridge/SKILL.md)
 - [Platform matrix (ZH)](docs/platform-matrix.md)
 - [Migration (ZH)](docs/migration.md)
 - [Roadmap (ZH)](docs/roadmap.md)

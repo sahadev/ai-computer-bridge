@@ -63,6 +63,13 @@ AI Computer Bridge lets your local AI work across countless devices as if they w
 安全，默认开启。  
 控制面在本机。配对码换取会话，令牌保护接口。跨网络只监听回环地址，通过 SSH 隧道连接。
 
+## AI Skill
+
+一份 skill，让 OpenCode、Codex、Claude 自动知道如何调用 aibridge。
+
+- 仓库路径：`skills/ai-computer-bridge/SKILL.md`
+- 安装：`cp -r skills/ai-computer-bridge ~/.config/opencode/skills/`
+
 ## 社交文案
 
 ### 即刻 / 朋友圈

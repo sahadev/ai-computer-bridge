@@ -176,6 +176,13 @@ h1 {
 .steps h3 { margin: 10px 0 8px; font-size: 22px; letter-spacing: -0.02em; }
 .steps p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.5; }
 
+.skill { border-radius: 22px; padding: 58px 36px; text-align: center; background: var(--bg-alt); }
+.skill h2 { margin: 0; font-size: clamp(32px, 4.4vw, 46px); letter-spacing: -0.035em; }
+.skill-lede { margin: 14px auto 0; max-width: 560px; color: var(--muted); font-size: 18px; line-height: 1.5; }
+.skill-actions { display: flex; align-items: center; justify-content: center; gap: 22px; flex-wrap: wrap; margin-top: 26px; }
+.skill pre { margin: 0; border-radius: 980px; padding: 11px 18px; background: var(--ink); color: #e8f2ee; font: 12.5px var(--mono); overflow-x: auto; max-width: 100%; }
+.skill code { font: inherit; }
+
 .security { border-radius: 22px; padding: 64px 40px; text-align: center; background: var(--bg-alt); }
 .security h2 { margin: 0; font-size: clamp(32px, 4.4vw, 46px); letter-spacing: -0.035em; }
 .security p { margin: 16px auto 0; max-width: 600px; color: var(--muted); font-size: 19px; line-height: 1.5; }
@@ -197,7 +204,7 @@ footer a:hover { color: var(--text); }
   .section { padding-top: 68px; }
   .grid, .case-grid, .steps { grid-template-columns: 1fr; }
   .card, .case-card { padding: 26px 24px; }
-  .security { padding: 44px 24px; }
+  .security, .skill { padding: 44px 24px; }
   .install { font-size: 12.5px; padding: 11px 16px; }
   .hero-terminal pre { font-size: 11px; padding: 18px 15px 20px; }
   .nav-inner { padding: 0 18px; }

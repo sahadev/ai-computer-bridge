@@ -117,6 +117,7 @@ test/
 
 - [统一架构](docs/architecture.md)
 - [Agent 协议草案](docs/protocol.md)
+- [本地 AI Skill](skills/ai-computer-bridge/SKILL.md)
 - [平台能力矩阵](docs/platform-matrix.md)
 - [旧仓库迁移与兼容](docs/migration.md)
 - [实施路线图](docs/roadmap.md)
