@@ -2,7 +2,7 @@
   "name": "ai-computer-bridge",
   "version": "0.1.0",
   "type": "module",
-  "description": "A local-first cross-platform operation layer for AI tools to control macOS, Windows and Linux machines.",
+  "description": "Let your AI work across countless devices as if they were one computer.",
   "bin": {
     "aibridge": "bin/aibridge.mjs",
     "macbridge": "bin/macbridge.mjs",

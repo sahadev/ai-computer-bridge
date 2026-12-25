@@ -3,20 +3,21 @@
 ## 定位
 
 **AI Computer Bridge**  
-一套控制面，连接 Mac 与 Windows。让本机 AI 像操作本机一样，操控每一台电脑。
+让本机 AI 跨越操作无数设备，就像操作同一台电脑。
 
 **English**  
-One control plane for Mac and Windows. Let your local AI control every computer.
+Let your AI work across countless devices as if they were one computer.
 
 ## 标语
 
-- 让本机 AI，操控每一台电脑。
-- 一套控制面，连接每一台电脑。
-- Control here. Compute anywhere.
-- One bridge. Every computer.
+- 无数台电脑，像一台一样。
+- 无数设备，一个工作流。
+- 跨越设备，像在同一台。
+- Many computers. One computer.
+- One bridge. Every device.
 
 **备选短句**
-- 不只本机。
+- 不止本机。
 - 下一步，在另一台电脑上。
 - 把算力借给 AI。
 - 远端，零依赖。
@@ -25,17 +26,17 @@ One control plane for Mac and Windows. Let your local AI control every computer.
 ## 简介
 
 ### 30 字
-一套控制面，让本机 AI 操控另一台 Mac 与 Windows。
+让本机 AI 跨越操作无数设备，就像操作同一台电脑。
 
 ### 80 字
-AI Computer Bridge 让本机 AI 在另一台电脑上执行命令、跑长任务、传文件、截屏与预检。远端零依赖，局域网直连，跨网络走 SSH 隧道。
+AI Computer Bridge 让本机 AI 跨越 Mac、Windows 与更多设备，像操作同一台电脑一样执行命令、跑长任务、传文件、截屏与预检。远端零依赖，局域网直连，跨网络走 SSH 隧道。
 
 ### 英文 One-liner
-AI Computer Bridge lets your local AI run commands, files, screenshots and long jobs on other Mac and Windows machines.
+AI Computer Bridge lets your local AI work across countless devices as if they were one computer.
 
 ## 六个特点（官网卡片）
 
-1. **多台电脑，一个目标。** 按平台、标签或名称选择设备。
+1. **无数设备，一个工作流。** 按平台、标签或名称选择设备。
 2. **远端，零依赖。** macOS 只需 bash 与 curl。Windows 只需 PowerShell。
 3. **任务，有始有终。** 流式日志、超时、取消、退出码。
 4. **文件，来回自如。** get 取回，put 下发。sha256 校验。
@@ -56,48 +57,44 @@ AI Computer Bridge lets your local AI run commands, files, screenshots and long 
 ## 社交文案
 
 ### 即刻 / 朋友圈
-给本机 AI 配了一台外置主机：AI Computer Bridge（aibridge）。
-
-另一台 Mac 或 Windows，像本机一样执行命令、跑长任务、传文件、截屏。远端零依赖，局域网直连，跨网络走 SSH 隧道。
+让本机 AI 跨越操作无数设备，就像操作同一台电脑。AI Computer Bridge（aibridge）把另一台 Mac 或 Windows 变成本机 AI 的执行面：命令、长任务、文件、截屏，全在同一个工作流里。
 
 GitHub：https://github.com/sahadev/ai-computer-bridge
 
 ### X / Twitter
-Introducing AI Computer Bridge (aibridge): one control plane for Mac and Windows.
+Introducing AI Computer Bridge (aibridge): work across countless devices as if they were one computer.
 
-Let your local AI run shell, PowerShell, AppleScript, files, screenshots and long jobs on another machine — like local.
+Let your local AI run shell, PowerShell, AppleScript, files, screenshots and long jobs on any Mac or Windows machine.
 
 https://github.com/sahadev/ai-computer-bridge
 
 ### LinkedIn
-Introducing AI Computer Bridge: one control plane for Mac and Windows.
+Introducing AI Computer Bridge: let your AI work across countless devices as if they were one computer.
 
-Let your local AI control another computer like it's local — commands, long jobs, files, screenshots and preflight, over LAN or SSH.
-
-Open source. Zero-dependency agents. https://github.com/sahadev/ai-computer-bridge
+Commands, long jobs, files, screenshots and preflight — over LAN or SSH. Open source. Zero-dependency agents. https://github.com/sahadev/ai-computer-bridge
 
 ### Show HN
-Show HN: AI Computer Bridge – let local AI control Mac and Windows machines
+Show HN: AI Computer Bridge – work across countless devices like one computer
 
 Local-first control plane + zero-dep remote agents (bash+curl / PowerShell). Multi-agent routing, streaming jobs, files with sha256, screenshots, preflight and SSH tunnels. Feedback welcome.
 
 ### 小红书 / 少数派
-**标题：我给本机 AI 配了台外置主机**
+**标题：让 AI 把无数台电脑当成一台用**
 另一台 Mac 或 Windows，现在可以像本机一样帮 AI 跑命令、跑长任务、传文件、截屏。开源、本地优先、远端零依赖。
 
 ## 元数据
 
 **GitHub About**
-> One control plane for Mac and Windows. Let your local AI control every computer.
+> Let your AI work across countless devices as if they were one computer.
 
 **GitHub Topics**
 `ai-agents`, `macos`, `windows`, `remote-execution`, `local-first`, `developer-tools`, `cli`
 
 **npm description**
-> One control plane for Mac and Windows. Let your local AI control every computer.
+> Let your AI work across countless devices as if they were one computer.
 
 **Website meta**
-> 一套控制面，连接 Mac 与 Windows。让本机 AI 像操作本机一样，操控每一台电脑。
+> 让本机 AI 跨越操作无数设备，就像操作同一台电脑。
 
 ## 素材
 

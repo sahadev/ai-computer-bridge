@@ -4,7 +4,7 @@
   <img src="website/logo.svg" alt="AI Computer Bridge" width="88" />
 </p>
 
-> 面向本机 AI 工具的跨平台电脑操作层：一套控制面，统一驱动 macOS、Windows 及后续 Linux 执行节点。
+> 面向本机 AI 工具的跨平台电脑操作层：让 AI 跨越操作无数设备，就像操作同一台电脑。
 
 官网（GitHub Pages）：https://sahadev.github.io/ai-computer-bridge/  
 官网源码：`website/` · 宣传物料：`docs/marketing/`

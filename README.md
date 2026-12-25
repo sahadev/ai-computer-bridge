@@ -4,7 +4,7 @@
   <img src="website/logo.svg" alt="AI Computer Bridge" width="88" />
 </p>
 
-A local-first operation layer for driving macOS, Windows, and future Linux execution nodes from local AI tools through one control plane.
+A local-first operation layer that lets your AI work across countless devices as if they were one computer.
 
 Website (GitHub Pages): https://sahadev.github.io/ai-computer-bridge/  
 Website source: `website/` · Marketing kit: `docs/marketing/`
