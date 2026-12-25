@@ -160,6 +160,16 @@ h1 {
 .card h3 { margin: 0 0 10px; font-size: 23px; line-height: 1.15; letter-spacing: -0.025em; }
 .card p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.5; }
 
+.case-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.case-card {
+  border-radius: 18px;
+  padding: 28px 28px 30px;
+  background: var(--bg-alt);
+}
+.case-card > span { color: var(--muted); font: 600 12px var(--mono); }
+.case-card h3 { margin: 12px 0 10px; font-size: 25px; line-height: 1.16; letter-spacing: -0.03em; }
+.case-card p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.5; }
+
 .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
 .steps article { border-top: 1px solid var(--line); padding-top: 18px; }
 .steps article > span { color: var(--muted); font: 600 12px var(--mono); }
@@ -185,8 +195,8 @@ footer a:hover { color: var(--text); }
 @media (max-width: 640px) {
   .hero { padding: 56px 0 54px; }
   .section { padding-top: 68px; }
-  .grid, .steps { grid-template-columns: 1fr; }
-  .card { padding: 26px 24px; }
+  .grid, .case-grid, .steps { grid-template-columns: 1fr; }
+  .card, .case-card { padding: 26px 24px; }
   .security { padding: 44px 24px; }
   .install { font-size: 12.5px; padding: 11px 16px; }
   .hero-terminal pre { font-size: 11px; padding: 18px 15px 20px; }

@@ -43,6 +43,15 @@ AI Computer Bridge lets your local AI work across countless devices as if they w
 5. **跨网络，一样简单。** SSH 反向隧道。无需公网 IP。
 6. **兼容旧命令。** macbridge 与 winbridge 继续可用。
 
+## 典型使用场景
+
+1. **第二台 Mac，成为算力。** 把 Xcode 构建、测试和脚本交给局域网里的另一台 Mac。本机继续思考和对话。
+2. **Mac 调度 Windows。** 下发安装包，执行 PowerShell，静默安装，再截屏确认。一条工作流走完。
+3. **长任务，不占本机。** 构建、测试、数据处理交给远端。流式日志、超时、取消，进度随时可见。
+4. **跨网络，像在同一个房间。** MacinCloud、云主机或异地办公室。SSH 反向隧道，无需公网 IP。
+5. **AI 给每台设备分派任务。** 给设备打上 xcode、windows-build、worker 标签，AI 按标签派活。
+6. **远程排障，有图有真相。** 一条命令拿回环境预检、工具链、屏幕截图和日志。
+
 ## 三步开始
 
 1. **启动控制面。** 在装 AI 的电脑上运行 `aibridge start`。
@@ -101,5 +110,5 @@ Local-first control plane + zero-dep remote agents (bash+curl / PowerShell). Mul
 - Logo：`website/logo.svg`
 - 官网：`website/index.html`
 - 分享图：`website/og-image.png`（1200×630）
-- 官网截图：`docs/marketing/website-desktop.png`、`website-mobile.png`
+- 官网截图：`docs/marketing/website-desktop.png`、`website-full.png`、`website-mobile.png`
 - 官网源文件：`website/index.html` / `styles.css` / `site.js` / `og.html`

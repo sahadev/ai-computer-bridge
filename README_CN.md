@@ -40,6 +40,15 @@ node bin/aibridge.mjs put ./local.txt /remote/path --agent platform:darwin --wai
 
 安装为命令后可用 `aibridge` 替代 `node bin/aibridge.mjs`（`npm link` 或 `npm install -g .`）。
 
+## 典型使用场景
+
+- **第二台 Mac，成为算力**：把 Xcode 构建、测试和脚本交给局域网里的另一台 Mac，本机继续思考和对话。
+- **Mac 调度 Windows**：下发安装包 → PowerShell 执行 → 静默安装 → 截图确认。
+- **长任务，不占本机**：构建、测试、数据处理交给远端，流式日志、超时、取消。
+- **跨网络，像在同一个房间**：MacinCloud、云主机或异地办公室，SSH 反向隧道，无需公网 IP。
+- **AI 给每台设备分派任务**：按 `xcode`、`windows-build`、`worker` 标签路由任务。
+- **远程排障**：一条命令拿回环境预检、工具链、截图和日志。
+
 ## 目标
 
 让本机 AI（OpenCode / Codex / Claude / Cursor 等）通过一个统一控制面，像操作本机一样操作多台电脑：

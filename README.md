@@ -32,6 +32,15 @@ node bin/aibridge.mjs put ./local.txt /remote/path --agent platform:darwin --wai
 
 Run `npm link` to use `aibridge` directly.
 
+## Typical use cases
+
+- **A second Mac as compute**: send Xcode builds, tests and scripts to another Mac on your LAN.
+- **Mac to Windows, one flow**: push an installer, run PowerShell, install silently and verify with a screenshot.
+- **Long jobs, off your machine**: builds, tests and data work with streaming logs, timeouts and cancel.
+- **Across networks**: MacinCloud, cloud hosts or remote offices over an SSH reverse tunnel, no public IP.
+- **Route work by label**: tag machines as `xcode`, `windows-build` or `worker` and let AI dispatch.
+- **Remote diagnosis**: preflight, toolchains, screenshots and logs in one command.
+
 ## Goals
 
 - One control plane (CLI + HTTP API + Web console; MCP-ready) running on Node.js 18+ with zero runtime dependencies.
