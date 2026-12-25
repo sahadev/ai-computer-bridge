@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background: radial-gradient(circle at 88% 10%, rgba(88,184,255,0.20), transparent 34rem), #070b10;
+    color: #f5f5f7;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Helvetica Neue", sans-serif;
+    position: relative;
+  }
+  .wrap { position: relative; display: grid; grid-template-columns: 1fr 420px; gap: 48px; padding: 58px 60px; height: 100%; align-items: center; }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 36px; font-size: 20px; font-weight: 600; letter-spacing: -0.01em; }
+  .brand img { width: 40px; height: 40px; border-radius: 10px; }
+  h1 { margin: 0; font-size: 66px; line-height: 1.04; letter-spacing: -0.045em; font-weight: 700; }
+  h1 em { font-style: normal; color: #8ee6c8; }
+  p { margin: 22px 0 0; color: #a1a1a6; font-size: 21px; line-height: 1.45; }
+  .terminal { border: 1px solid #263747; border-radius: 18px; background: #0b1118; box-shadow: 0 30px 70px rgba(0,0,0,0.5); overflow: hidden; }
+  .tbar { display: flex; align-items: center; gap: 7px; padding: 12px 15px; border-bottom: 1px solid #1e2d3d; }
+  .tbar i { width: 8px; height: 8px; border-radius: 50%; background: #3a4a5b; }
+  .tbar i:nth-child(1) { background: #ff806a; }
+  .tbar i:nth-child(2) { background: #f7cf6a; }
+  .tbar i:nth-child(3) { background: #8ee6c8; }
+  .tbar span { margin-left: 8px; color: #728595; font: 600 10px ui-monospace, Menlo, monospace; }
+  pre { margin: 0; padding: 20px 18px; color: #e8f2ee; font: 12px/1.85 ui-monospace, Menlo, monospace; white-space: pre-wrap; }
+  .m { color: #718391; } .g { color: #8ee6c8; } .b { color: #58b8ff; }
+  .foot { position: absolute; left: 60px; bottom: 24px; color: #6e8190; font: 500 13px -apple-system, sans-serif; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div>
+      <div class="brand"><img src="./logo.svg" alt="" /><span>AI Computer Bridge</span></div>
+      <h1>Let your local AI<br /><em>control every computer.</em></h1>
+      <p>One control plane for Mac and Windows.</p>
+    </div>
+    <div class="terminal">
+      <div class="tbar"><i></i><i></i><i></i><span>aibridge</span></div>
+      <pre><span class="m">$</span> aibridge status
+<span class="g">Agent：2</span>
+  <span class="g">●</span> MacBook Air <span class="m">[macOS]</span>
+  <span class="b">●</span> WIN-BOX <span class="m">[Windows]</span>
+
+<span class="m">$</span> aibridge run --agent platform:darwin \
+    --wait 'xcodebuild -scheme App archive'
+<span class="g">✓ success</span> · exit 0
+
+<span class="m">$</span> aibridge put ./App.ipa C:\deploy\App.ipa
+<span class="g">✓ verified</span> · sha256
+
+<span class="m">$</span> aibridge screenshot --out shot.png
+<span class="g">✓ 2880×1800</span></pre>
+    </div>
+  </div>
+  <div class="foot">github.com/sahadev/ai-computer-bridge</div>
+</body>
+</html>
