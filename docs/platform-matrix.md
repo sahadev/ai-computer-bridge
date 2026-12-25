@@ -42,7 +42,7 @@ Agent 注册时上报的 `capabilities` 建议取值：
 - `test`：可运行连通性/身份测试
 - `install-env`：可安装构建环境（Windows 首期）
 - `install-artifact`：可安装控制面最新 artifact（Windows 首期）
-- `fetch` / `put`：可取回/下发文件
+- `fetch-artifact` / `put-artifact`：可取回/下发文件
 - `gui`：存在可用图形会话（截图/AppleScript 才可靠）
 - `tunnel`：已配置/可使用 SSH 反向隧道（控制面侧属性，可选）
 

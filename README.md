@@ -4,12 +4,26 @@ A local-first operation layer for driving macOS, Windows, and future Linux execu
 
 ## Status
 
-Architecture planning stage. This repository will unify the capabilities of:
+Working unified implementation (v0.1.0). Shared control plane, macOS agent (temporary / LaunchAgent persistent), Windows agent and PowerShell jobs, multi-agent selection, CLI, web console, LAN pairing, SSH reverse tunnel, bidirectional file transfer (`get`/`put`), screenshots, preflight and legacy `macbridge` / `winbridge` compatibility shims are implemented.
 
-- [ai-macos-bridge](https://github.com/sahadev/ai-macos-bridge) — macOS agent, LaunchAgent installer, AppleScript, SSH reverse tunnel
-- [ai-windows-bridge](https://github.com/sahadev/ai-windows-bridge) — Windows PowerShell agent, build environment bootstrap, artifact install, OpenSSH bootstrap
+## Quick Start
 
-`ai-macos-bridge` was forked from `ai-windows-bridge`, then diverged heavily. This repository rebuilds the shared core with platform adapters so both platforms, plus future ones, share one control plane.
+```bash
+cd ~/Code/other/ai-computer-bridge
+node bin/aibridge.mjs start --code 123456
+```
+
+Open the printed LAN pairing URL on the remote machine, copy the macOS install command (or Windows PowerShell agent command) and run it. Then:
+
+```bash
+node bin/aibridge.mjs status
+node bin/aibridge.mjs run --agent platform:darwin --wait 'sw_vers; whoami'
+node bin/aibridge.mjs screenshot --agent platform:darwin --wait --out /tmp/shot.png
+node bin/aibridge.mjs get /remote/file --agent platform:darwin --wait --out ./file
+node bin/aibridge.mjs put ./local.txt /remote/path --agent platform:darwin --wait
+```
+
+Run `npm link` to use `aibridge` directly.
 
 ## Goals
 

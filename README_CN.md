@@ -4,12 +4,34 @@
 
 ## 状态
 
-当前处于 **统一架构规划阶段**。本仓库将合并并重写以下两个已有仓库的能力：
+**可用的统一实现（v0.1.0）**：共享控制面、macOS Agent（临时/LaunchAgent 常驻）、Windows Agent 与 PowerShell 任务、多 Agent 选择、CLI、Web 控制台、局域网配对、SSH 反向隧道、双向文件传输（`get`/`put`）、截图、预检已实现。原有仓库的兼容入口（`macbridge`、`winbridge`）与旧环境变量 / 旧 API 路由保留。
+
+合并来源：
 
 - [ai-macos-bridge](https://github.com/sahadev/ai-macos-bridge)（v0.2.0，macOS Agent、LaunchAgent、AppleScript、SSH 反向隧道）
 - [ai-windows-bridge](https://github.com/sahadev/ai-windows-bridge)（v0.3.2，Windows PowerShell Agent、构建环境安装、产物安装、OpenSSH 初始化）
 
-`ai-macos-bridge` 原本 fork 自 `ai-windows-bridge`，分叉后两边各自演化，`server.mjs` 已经严重分叉。统一架构将采用共享内核 + 平台适配器的结构，把两边的能力完整收拢到同一产品里。
+## 快速使用
+
+```bash
+cd ~/Code/other/ai-computer-bridge
+node bin/aibridge.mjs start --code 123456
+```
+
+终端会打印 Web 控制台地址与局域网配对地址（例如 `http://192.168.x.x:47833/?code=123456`）。
+
+在远端 Mac 上打开配对地址，复制页面上的 **macOS 安装命令** 到终端执行；或在远端 Windows PowerShell 中执行 Windows Agent 命令。Agent 连上后：
+
+```bash
+node bin/aibridge.mjs status
+node bin/aibridge.mjs run --agent platform:darwin --wait 'sw_vers; whoami'
+node bin/aibridge.mjs preflight --agent platform:darwin --wait
+node bin/aibridge.mjs screenshot --agent platform:darwin --wait --out /tmp/shot.png
+node bin/aibridge.mjs get /remote/file --agent platform:darwin --wait --out ./file
+node bin/aibridge.mjs put ./local.txt /remote/path --agent platform:darwin --wait
+```
+
+安装为命令后可用 `aibridge` 替代 `node bin/aibridge.mjs`（`npm link` 或 `npm install -g .`）。
 
 ## 目标
 

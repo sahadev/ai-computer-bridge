@@ -1,0 +1,34 @@
+{
+  "name": "ai-computer-bridge",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A local-first cross-platform operation layer for AI tools to control macOS, Windows and Linux machines.",
+  "bin": {
+    "aibridge": "bin/aibridge.mjs",
+    "macbridge": "bin/macbridge.mjs",
+    "winbridge": "bin/winbridge.mjs"
+  },
+  "files": [
+    "agent",
+    "bin",
+    "lib",
+    "server.mjs",
+    "docs",
+    "README.md",
+    "README_CN.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "start": "node bin/aibridge.mjs start",
+    "status": "node bin/aibridge.mjs status",
+    "run": "node bin/aibridge.mjs run",
+    "test": "node --test",
+    "check": "node --check server.mjs && node --check bin/aibridge.mjs && node --check lib/auth.mjs && node --check lib/config.mjs && node --check lib/state.mjs && node --check lib/jobs.mjs && node --check lib/agents.mjs && node --check lib/files.mjs && node --check lib/tunnel.mjs && node --check lib/platforms/index.mjs && node --check lib/platforms/macos.mjs && node --check lib/platforms/windows.mjs && node --check lib/platforms/linux.mjs && node --check lib/http/pages.mjs",
+    "prepublishOnly": "npm test && npm run check"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

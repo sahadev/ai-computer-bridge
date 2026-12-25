@@ -102,7 +102,7 @@
   "computerName": "Alice's MacBook Air",
   "osVersion": "26.1",
   "arch": "arm64",
-  "capabilities": ["shell", "applescript", "screenshot", "preflight", "fetch", "put", "gui"],
+  "capabilities": ["shell", "applescript", "screenshot", "preflight", "test", "fetch-artifact", "put-artifact", "gui"],
   "labels": ["lan", "xcode", "worker"],
   "baseUrl": "http://192.168.1.23:47833",
   "transport": "lan",
@@ -214,7 +214,7 @@
 export const macosAdapter = {
   platform: 'darwin',
   label: 'macOS',
-  capabilities: ['shell', 'applescript', 'screenshot', 'preflight', 'fetch', 'put', 'gui'],
+  capabilities: ['shell', 'applescript', 'screenshot', 'preflight', 'test', 'fetch-artifact', 'put-artifact', 'gui'],
   detectLegacyRegister(payload) { ... },
   normalizeRegister(payload) { ... },
   buildAgentScript({ baseUrl, token }) { ... },      // GET /run_agent.sh
